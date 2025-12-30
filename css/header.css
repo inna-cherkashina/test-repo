@@ -1,0 +1,142 @@
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background-color: #2d2d2d;
+  z-index: 1000;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  border-radius: 0px 0px 40px 40px;
+  -webkit-border-radius: 0px 0px 40px 40px;
+  -moz-border-radius: 0px 0px 40px 40px;
+  -ms-border-radius: 0px 0px 40px 40px;
+  -o-border-radius: 0px 0px 40px 40px;
+}
+
+.header-container {
+  padding: 27px 0px 26px 0px;
+  max-width: 1920px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 1 часть: Логотип */
+.header-logo {
+  flex-shrink: 0;
+}
+
+/* 2 часть: Меню */
+.header-menu {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  justify-content: center;
+}
+
+.menu-link {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.menu-link:hover {
+  color: var(--grey-2);
+}
+
+.menu-link:active {
+  color: var(--orange-juice);
+}
+
+/* 3 часть: Контакты */
+.header-contacts {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.contact-link {
+  text-decoration: none;
+}
+
+.contact-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white);
+  line-height: 0px;
+  font-size: 32px;
+  line-height: 32px;
+  transition: all 0.3s ease;
+}
+
+.contact-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  background-image: url('../img/telegram_icon.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .header-menu {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #e9ecef;
+  }
+
+  .menu-link {
+    font-size: 14px;
+  }
+
+  .header-contacts {
+    gap: 10px;
+  }
+
+  .contact-link {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .contact-text {
+    display: none;
+  }
+
+  .contact-icon {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-menu {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .menu-link {
+    font-size: 12px;
+    padding: 3px 5px;
+  }
+}

@@ -1,0 +1,93 @@
+/* Секция табов */
+.tabs-section {
+  width: 100%;
+  position: relative;
+  margin-top: -80px; /* Накладываем табы на баннер на высоту табов */
+  z-index: 10;
+}
+
+.tabs-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.tab-item {
+  width: 280px;
+  height: 88px;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--grey);
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 16px 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  text-align: center;
+  border-radius: 20px 20px 0px 0px;
+  -webkit-border-radius: 20px 20px 0px 0px;
+  -moz-border-radius: 20px 20px 0px 0px;
+  -ms-border-radius: 20px 20px 0px 0px;
+  -o-border-radius: 20px 20px 0px 0px;
+}
+
+.tab-item:hover {
+  border-color: var(--orange-juice);
+  color: var(--orange-juice);
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 1024px) {
+  .tabs-container {
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  .tab-item {
+    font-size: 16px;
+    padding: 14px 24px;
+  }
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .tabs-section {
+    margin-top: -60px;
+  }
+
+  .tabs-container {
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .tab-item {
+    font-size: 14px;
+    padding: 12px 20px;
+    white-space: normal;
+    flex: 1 1 calc(50% - 5px);
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs-section {
+    margin-top: -50px;
+  }
+
+  .tabs-container {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .tab-item {
+    font-size: 12px;
+    padding: 10px 16px;
+    flex: 1 1 100%;
+  }
+}
