@@ -2,7 +2,7 @@
 .tabs-section {
   width: 100%;
   position: relative;
-  margin-top: -80px; /* Накладываем табы на баннер на высоту табов */
+  margin-top: -85px; /* Накладываем табы на баннер на высоту табов */
   z-index: 10;
 }
 

@@ -27,3 +27,24 @@
   color: var(--dark-grey);
   text-align: left;
 }
+
+/* Заголовки для секций */
+.title-section {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.title-section-first {
+  color: var(--dark-grey);
+  display: block;
+}
+
+.title-section-second {
+  color: var(--orange-juice);
+  display: block;
+}
+
+/* Заголовки для карточек */
