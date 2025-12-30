@@ -1,0 +1,133 @@
+/* Футер */
+.footer {
+  width: 100%;
+  background-color: var(--dark-grey);
+  padding: 80px 0px;
+  color: var(--white);
+  border-radius: 50px 50px 0px 0px;
+  -webkit-border-radius: 50px 50px 0px 0px;
+  -moz-border-radius: 50px 50px 0px 0px;
+  -ms-border-radius: 50px 50px 0px 0px;
+  -o-border-radius: 50px 50px 0px 0px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-copyright {
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  color: var(--white);
+}
+
+.footer-company {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--white);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--grey);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-separator {
+  color: var(--grey-2);
+  font-size: 14px;
+  margin: 0 4px;
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 1024px) {
+  .footer {
+    padding: 32px 16px;
+  }
+
+  .footer-copyright,
+  .footer-company,
+  .footer-link {
+    font-size: 13px;
+  }
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .footer {
+    padding: 28px 12px;
+  }
+
+  .footer-content {
+    gap: 12px;
+  }
+
+  .footer-copyright,
+  .footer-company {
+    font-size: 12px;
+  }
+
+  .footer-links {
+    gap: 6px;
+  }
+
+  .footer-link {
+    font-size: 12px;
+  }
+
+  .footer-separator {
+    font-size: 12px;
+    margin: 0 2px;
+  }
+}
+
+/* Адаптивность для разрешения 360px */
+@media (max-width: 360px) {
+  .footer {
+    padding: 24px 8px;
+  }
+
+  .footer-content {
+    gap: 10px;
+  }
+
+  .footer-copyright,
+  .footer-company {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-separator {
+    display: none;
+  }
+
+  .footer-link {
+    font-size: 11px;
+    padding: 4px 0;
+  }
+}
